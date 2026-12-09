@@ -4,8 +4,8 @@
 
 Tüm kitap kayıtları, okuma ilerlemeleri, alıntılar, yıllık okuma hedefi ve tema tercihi tarayıcının **`LocalStorage`** alanında kalıcı olarak saklanır; ayrıca JSON formatında yedeklenebilir ve geri yüklenebilir.
 
-> **Canlı Demo:** _Yayınlandıktan sonra Netlify / Vercel linki buraya eklenecektir._  
-> **GitHub Deposu:** _Public depo oluşturulduktan sonra GitHub linki buraya eklenecektir._
+> **Canlı Demo:** https://kitaprafi-okuma-takip.netlify.app
+> **GitHub Deposu:** https://github.com/simgemelek/kitaprafi-okuma-takip
 
 ---
 
